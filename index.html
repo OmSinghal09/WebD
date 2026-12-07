@@ -3,66 +3,202 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TO-DO Application</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>Wildlife- Flora and fauna</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="todo-wrapper">
-            <header class="header">
-                <h1>My TO-DO List</h1>
-                <p class="subtitle">Stay organized and productive</p>
-            </header>
+        <header>
+            <nav>
+                <h2 class="logo">Wildlife.</h2>
 
-            <div class="input-section">
-                <div class="input-group">
-                    <input 
-                        type="text" 
-                        id="todoInput" 
-                        class="todo-input" 
-                        placeholder="Add a new task..."
-                        autocomplete="off"
-                    >
-                    <button id="addBtn" class="add-btn">Add Task</button>
-                </div>
-            </div>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#flora">Flora</a></li>
+                    <li><a href="#fauna">Fauna</a></li>
+                    <li><a href="#conservation">Conservation</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+                <section id="home" class="hero">
+                    <div class="hero-content">
+                        <p class="tagline">EXPLORE THE WILD</p> 
+                        <h1>A World Worth Protecting</h1>
+                        <p>
+                            Discover the incredible flora and fauna of the Indian Subcontinent. 
+                            Learn about the endangered species and why protecting them matters.
+                        </p>
+                        <a href="#flora" class="hero-btn">Explore Wildlife</a>
+                    </div>
+                </section>
 
-            <div class="filters">
-                <button class="filter-btn active" data-filter="all">All</button>
-                <button class="filter-btn" data-filter="active">Active</button>
-                <button class="filter-btn" data-filter="completed">Completed</button>
-            </div>
-
-            <div class="stats">
-                <span class="stat-item">
-                    <span class="stat-label">Total:</span>
-                    <span id="totalCount" class="stat-value">0</span>
-                </span>
-                <span class="stat-item">
-                    <span class="stat-label">Completed:</span>
-                    <span id="completedCount" class="stat-value">0</span>
-                </span>
-                <span class="stat-item">
-                    <span class="stat-label">Remaining:</span>
-                    <span id="remainingCount" class="stat-value">0</span>
-                </span>
-            </div>
-
-            <div id="todoList" class="todo-list">
-                <!-- Tasks will be added here dynamically -->
-            </div>
-
-            <div class="empty-state" id="emptyState">
-                <p class="empty-icon">📋</p>
-                <p class="empty-text">No tasks yet. Add one to get started!</p>
-            </div>
-
-            <div class="actions">
-                <button id="clearCompletedBtn" class="clear-btn">Clear Completed</button>
-            </div>
-        </div>
+<section class="biodiversity" id="about">
+    <div class="section-heading">
+        <p class="eyebrow">DISCOVER OUR NATURAL WORLD</p>
+        <h2>Nature in All Its Diversity</h2>
+        <p>
+            The Indian Subcontinent is home to an incredible variety
+            of plants and animals. From dense forests to vast
+            grasslands, every ecosystem plays an important role
+            in maintaining the balance of nature.
+        </p>
     </div>
 
-    <script src="script.js"></script>
+    <div class="nature-cards">
+
+        <div class="nature-card">
+            <img src="https://images.unsplash.com/photo-1448375240586-882707db888b"
+                 alt="Lush green forest">
+            <div class="card-content">
+                <h3>Flora</h3>
+                <p>
+                    Explore the diverse plant life, from towering
+                    trees to delicate flowering plants.
+                </p>
+            </div>
+        </div>
+
+        <div class="nature-card">
+            <img src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5"
+                 alt="Tiger in its natural habitat">
+            <div class="card-content">
+                <h3>Fauna</h3>
+                <p>
+                    Discover the fascinating wildlife that
+                    inhabits the forests and ecosystems of our region.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="threats" id="threats">
+
+    <div class="section-heading">
+        <p class="eyebrow">THE CHALLENGES WE FACE</p>
+        <h2>Threats to Our Biodiversity</h2>
+        <p>
+            Our natural ecosystems face growing challenges.
+            Understanding these threats is the first step
+            towards protecting our planet.
+        </p>
+    </div>
+
+    <div class="threat-grid">
+
+        <div class="threat-card">
+            <span class="threat-icon">🌳</span>
+            <h3>Deforestation</h3>
+            <p>
+                Cutting down forests destroys natural habitats
+                and threatens countless plant and animal species.
+            </p>
+        </div>
+
+        <div class="threat-card">
+            <span class="threat-icon">🏞️</span>
+            <h3>Habitat Loss</h3>
+            <p>
+                Urbanisation and expanding infrastructure reduce
+                the natural spaces wildlife depends on.
+            </p>
+        </div>
+
+        <div class="threat-card">
+            <span class="threat-icon">🌊</span>
+            <h3>Pollution</h3>
+            <p>
+                Plastic waste and harmful chemicals damage
+                rivers, forests and other ecosystems.
+            </p>
+        </div>
+
+        <div class="threat-card">
+            <span class="threat-icon">🌡️</span>
+            <h3>Climate Change</h3>
+            <p>
+                Changing temperatures and weather patterns
+                disturb ecosystems and wildlife populations.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="conservation" id="conservation">
+
+    <div class="conservation-content">
+
+        <div class="conservation-text">
+            <p class="eyebrow">PROTECT WHAT MATTERS</p>
+
+            <h2>Conservation Begins With Us</h2>
+
+            <p>
+                Protecting biodiversity is essential for maintaining
+                ecological balance and preserving our natural heritage.
+                Every effort, big or small, can make a difference.
+            </p>
+
+            <ul>
+                <li>Protect and restore natural habitats.</li>
+                <li>Reduce plastic waste and pollution.</li>
+                <li>Support wildlife conservation programmes.</li>
+                <li>Spread awareness about endangered species.</li>
+            </ul>
+
+        </div>
+
+        <div class="conservation-image">
+            <img
+                src="https://images.unsplash.com/photo-1472396961693-142e6e269027"
+                alt="Wildlife in a natural forest habitat">
+        </div>
+
+    </div>
+
+</section>
+
+        </main>
+            
+<footer class="site-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-about">
+            <h2>WildLife<span>.</span></h2>
+            <p>
+                Discover, understand and protect the incredible
+                biodiversity of the Indian Subcontinent.
+                Together, we can make a difference.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Explore</h3>
+            <a href="#about">Biodiversity</a>
+            <a href="#species">Endangered Species</a>
+            <a href="#threats">Environmental Threats</a>
+            <a href="#conservation">Conservation</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Learn More</h3>
+            <a href="https://www.wwfindia.org/" target="_blank">WWF India</a>
+            <a href="https://www.iucnredlist.org/" target="_blank">IUCN Red List</a>
+            <a href="https://moef.gov.in/" target="_blank">MoEFCC India</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 WildLife. All Rights Reserved.</p>
+        <p>Created with a passion for nature 🌿</p>
+    </div>
+
+</footer>
+
 </body>
 </html>
